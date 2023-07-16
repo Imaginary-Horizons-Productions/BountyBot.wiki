@@ -1,13 +1,21 @@
 ### /about
-> Permission Level: ViewChannel
 
 > Usable in DMs: true
 
 > Cooldown: 3 second(s)
 
 Get BountyBot's description and contributors
-### /commands
+### /bounty
 > Permission Level: ViewChannel
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+Bounties are user-created objectives for other server members to complete
+#### /bounty post
+Post your own bounty (+1 XP)
+### /commands
 
 > Usable in DMs: true
 
@@ -35,7 +43,6 @@ Provide feedback on this bot to the developers
 
 the type of feedback you'd like to provide
 ### /scoreboard
-> Permission Level: ViewChannel
 
 > Usable in DMs: false
 
@@ -47,7 +54,6 @@ View the XP scoreboard
 
 The Season Scoreboard only includes hunters with XP this season
 ### /stats
-> Permission Level: ViewChannel
 
 > Usable in DMs: false
 
@@ -55,9 +61,8 @@ The Season Scoreboard only includes hunters with XP this season
 
 Get the BountyBot stats for yourself or someone else
 #### bounty-hunter (optional)
-Whose stats to check, BountyBot for the guild's stats
+Whose stats to check; BountyBot for the server stats, empty for yourself
 ### /version
-> Permission Level: ViewChannel
 
 > Usable in DMs: true
 
