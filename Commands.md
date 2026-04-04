@@ -84,33 +84,29 @@ Configure the XP coefficient for bounty hunter levels (default 3)
 
 Configure the max number (between 1 and 10) of bounty slots hunters can have (default 5)
 
-#### toast-thumbnail-url (optional)
+### /config-server-thumbnails-premium
 
-Set a url pointing to an image to use as thumbnail on toasts
+> 💎 Premium Command 💎
 
-#### open-bounty-thumbnail-url (optional)
+> Usable in: Servers
 
-Set a url pointing to an image to use as thumbnail on open bounties
+> Cooldown: 3 seconds
 
-#### completed-bounty-thumbnail-url (optional)
+> Permission Level: ManageGuild
 
-Set a url pointing to an image to use as thumbnail on completed bounties
+Configure thumbnails for server messages (Premium)
 
-#### deleted-bounty-thumbnail-url (optional)
+### /config-user-thumbnails-premium
 
-Set a url pointing to an image to use as thumbnail on deleted bounties
+> 💎 Premium Command 💎
 
-#### scoreboard-thumbnail-url (optional)
+> Usable in: Servers
 
-Set a url pointing to an image to use as thumbnail on the scoreboard
+> Cooldown: 3 seconds
 
-#### goal-completion-thumbnail-url (optional)
+> Permission Level: ManageGuild
 
-Set a url pointing to an image to use as thumbnail in server goal completion messages
-
-#### raffle-thumbnail-url (optional)
-
-Set a url pointing to an image to use as thumbnail in raffle winner messages
+Configure thumbnails shown for Toasts and Bounties (Premium)
 
 ### /config-server
 
