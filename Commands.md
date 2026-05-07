@@ -188,7 +188,7 @@ Distribute rewards for turn-ins of an evergreen bounty to up to 5 bounty hunters
 
 #### /evergreen take-down
 
-Take down one of your bounties without awarding XP (forfeit posting XP)
+Take down one of the server's Evergreen Bounties
 
 ### /feedback
 
