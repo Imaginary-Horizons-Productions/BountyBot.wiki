@@ -28,6 +28,10 @@ Edit the title, description, image, or time of one of your bounties
 
 List all of a hunter's open bounties (default: your own)
 
+#### /bounty ping
+
+Mention bounty hunters that reacted to your bounty's thread or event
+
 #### /bounty post
 
 Post your own bounty (+1 XP)
