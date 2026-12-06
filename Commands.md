@@ -1,13 +1,5 @@
 ## Slash Commands
 
-### /about
-
-> Usable in: DMs, Servers, and Group DMs
-
-> Cooldown: 3 seconds
-
-Get BountyBot's description and contributors
-
 ### /bounty
 
 > Usable in: Servers
@@ -55,6 +47,188 @@ Move one of your bounties to another slot to change its reward
 #### /bounty take-down
 
 Take down one of your bounties without awarding XP (forfeit posting XP)
+
+### /create-default
+
+> Usable in: Servers
+
+> Cooldown: 30 seconds
+
+> Permission Level: ManageChannels
+
+#### /create-default bounty-board-forum
+
+Create a new bounty board forum channel sibling to this channel
+
+#### /create-default scoreboard-reference
+
+Create a reference channel with the BountyBot Scoreboard
+
+#### /create-default rank-roles
+
+Create the default ranks for this server including Discord roles (and delete old ranks)
+
+### /evergreen
+
+> 💎 Premium Command 💎
+
+> Usable in: Servers
+
+> Cooldown: 3 seconds
+
+> Permission Level: ManageChannels
+
+#### /evergreen post
+
+Post an evergreen bounty, limit 10
+
+#### /evergreen edit
+
+Change the name, description, or image of an evergreen bounty
+
+#### /evergreen swap
+
+Swap the rewards of two evergreen bounties
+
+#### /evergreen showcase
+
+Show the embed for an evergreen bounty
+
+#### /evergreen complete
+
+Distribute rewards for turn-ins of an evergreen bounty to up to 5 bounty hunters
+
+#### /evergreen take-down
+
+Take down one of the server's Evergreen Bounties
+
+### /festival
+
+> 💎 Premium Command 💎
+
+> Usable in: Servers
+
+> Cooldown: 3 seconds
+
+> Permission Level: ManageGuild
+
+#### /festival start-gp
+
+Start a GP multiplier festival
+
+#### /festival start-xp
+
+Start an XP multiplier festival
+
+#### /festival close-gp
+
+End the festival, returning to normal GP
+
+#### /festival close-xp
+
+End the festival, returning to normal XP
+
+### /moderation
+
+> Usable in: Servers
+
+> Cooldown: 3 seconds
+
+> Permission Level: ManageRoles
+
+#### /moderation bountybot-ban
+
+Toggle whether the provided user can interact with bounties or toasts
+
+#### /moderation gp-penalty
+
+Reduce the GP of the open Server Goal
+
+#### /moderation revoke-goal-bonus
+
+Revoke Goal contribution item find bonus
+
+#### /moderation season-disqualify
+
+Toggle disqualification from ranking for a bounty hunter in the current season
+
+#### /moderation take-down
+
+Take down another user's bounty
+
+#### /moderation user-report
+
+Get the BountyBot moderation stats for a user
+
+#### /moderation xp-penalty
+
+Reduce a bounty hunter's XP
+
+### /raffle
+
+> Usable in: DMs, Servers, and Group DMs
+
+> Cooldown: 3 seconds
+
+> Permission Level: ManageGuild
+
+#### /raffle announce-upcoming
+
+Announce an upcoming raffle
+
+#### /raffle by-level
+
+Select a user at or above a particular level
+
+#### /raffle by-rank
+
+Select a user at or above a particular rank
+
+### /rank
+
+> 💎 Premium Command 💎
+
+> Usable in: Servers
+
+> Cooldown: 3 seconds
+
+> Permission Level: ManageRoles
+
+#### /rank add
+
+Add a seasonal rank for showing outstanding bounty hunters
+
+#### /rank edit
+
+Change the role or rankmoji for a seasonal rank
+
+#### /rank remove
+
+Remove one or more existing seasonal ranks
+
+### /reset
+
+> Usable in: Servers
+
+> Cooldown: 3 seconds
+
+> Permission Level: ManageGuild
+
+#### /reset all-hunter-stats
+
+IRREVERSIBLY reset all bounty hunter stats on this server
+
+#### /reset server-settings
+
+IRREVERSIBLY return all server configs to default
+
+### /about
+
+> Usable in: DMs, Servers, and Group DMs
+
+> Cooldown: 3 seconds
+
+Get BountyBot's description and contributors
 
 ### /commands
 
@@ -132,26 +306,6 @@ Configure who to send notifications to (default @here)
 
 Toggle whether reacting with 🥂 to quickly raise a toast
 
-### /create-default
-
-> Usable in: Servers
-
-> Cooldown: 30 seconds
-
-> Permission Level: ManageChannels
-
-#### /create-default bounty-board-forum
-
-Create a new bounty board forum channel sibling to this channel
-
-#### /create-default scoreboard-reference
-
-Create a reference channel with the BountyBot Scoreboard
-
-#### /create-default rank-roles
-
-Create the default ranks for this server including Discord roles (and delete old ranks)
-
 ### /data-policy
 
 > Usable in: DMs, Servers, and Group DMs
@@ -159,40 +313,6 @@ Create the default ranks for this server including Discord roles (and delete old
 > Cooldown: 3 seconds
 
 Get a link to BountyBot's data policy page
-
-### /evergreen
-
-> 💎 Premium Command 💎
-
-> Usable in: Servers
-
-> Cooldown: 3 seconds
-
-> Permission Level: ManageChannels
-
-#### /evergreen post
-
-Post an evergreen bounty, limit 10
-
-#### /evergreen edit
-
-Change the name, description, or image of an evergreen bounty
-
-#### /evergreen swap
-
-Swap the rewards of two evergreen bounties
-
-#### /evergreen showcase
-
-Show the embed for an evergreen bounty
-
-#### /evergreen complete
-
-Distribute rewards for turn-ins of an evergreen bounty to up to 5 bounty hunters
-
-#### /evergreen take-down
-
-Take down one of the server's Evergreen Bounties
 
 ### /feedback
 
@@ -209,32 +329,6 @@ Provide BountyBot feedback and get an invite to the test server
 > Choices: `bug report`, `feature request`
 
 the type of feedback you'd like to provide
-
-### /festival
-
-> 💎 Premium Command 💎
-
-> Usable in: Servers
-
-> Cooldown: 3 seconds
-
-> Permission Level: ManageGuild
-
-#### /festival start-gp
-
-Start a GP multiplier festival
-
-#### /festival start-xp
-
-Start an XP multiplier festival
-
-#### /festival close-gp
-
-End the festival, returning to normal GP
-
-#### /festival close-xp
-
-End the festival, returning to normal XP
 
 ### /inventory
 
@@ -260,42 +354,6 @@ Get details on a selected item and a button to use it
 
 The item to look up details on
 
-### /moderation
-
-> Usable in: Servers
-
-> Cooldown: 3 seconds
-
-> Permission Level: ManageRoles
-
-#### /moderation bountybot-ban
-
-Toggle whether the provided user can interact with bounties or toasts
-
-#### /moderation gp-penalty
-
-Reduce the GP of the open Server Goal
-
-#### /moderation revoke-goal-bonus
-
-Revoke Goal contribution item find bonus
-
-#### /moderation season-disqualify
-
-Toggle disqualification from ranking for a bounty hunter in the current season
-
-#### /moderation take-down
-
-Take down another user's bounty
-
-#### /moderation user-report
-
-Get the BountyBot moderation stats for a user
-
-#### /moderation xp-penalty
-
-Reduce a bounty hunter's XP
-
 ### /premium
 
 > Usable in: DMs, Servers, and Group DMs
@@ -303,64 +361,6 @@ Reduce a bounty hunter's XP
 > Cooldown: 3 seconds
 
 List perks for supporting IHP development
-
-### /raffle
-
-> Usable in: DMs, Servers, and Group DMs
-
-> Cooldown: 3 seconds
-
-> Permission Level: ManageGuild
-
-#### /raffle announce-upcoming
-
-Announce an upcoming raffle
-
-#### /raffle by-level
-
-Select a user at or above a particular level
-
-#### /raffle by-rank
-
-Select a user at or above a particular rank
-
-### /rank
-
-> 💎 Premium Command 💎
-
-> Usable in: Servers
-
-> Cooldown: 3 seconds
-
-> Permission Level: ManageRoles
-
-#### /rank add
-
-Add a seasonal rank for showing outstanding bounty hunters
-
-#### /rank edit
-
-Change the role or rankmoji for a seasonal rank
-
-#### /rank remove
-
-Remove one or more existing seasonal ranks
-
-### /reset
-
-> Usable in: Servers
-
-> Cooldown: 3 seconds
-
-> Permission Level: ManageGuild
-
-#### /reset all-hunter-stats
-
-IRREVERSIBLY reset all bounty hunter stats on this server
-
-#### /reset server-settings
-
-IRREVERSIBLY return all server configs to default
 
 ### /scoreboard
 
@@ -444,7 +444,7 @@ A bounty hunter you are toasting to
 
 #### image-url (optional)
 
-The URL to the image to add to the toast
+The image to add to the toast
 
 ### /tutorial
 
